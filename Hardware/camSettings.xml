@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<struct>
+    <Video>
+        <DeviceID>1</DeviceID> 
+        <VidResX>5472</VidResX>
+        <VidResY>3648</VidResY>
+        <CHC>
+            <Xl>0</Xl>
+            <Xc>0</Xc>
+            <Xr>0</Xr>
+            <Yt>0</Yt>
+            <Yc>0</Yc>
+            <Yb>0</Yb>
+        </CHC>
+    </Video>
+</struct>
